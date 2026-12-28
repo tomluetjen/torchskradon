@@ -1,3 +1,8 @@
+---
+name: Bug report
+about: Report a bug or unexpected behavior
+---
+
 ### Steps to reproduce
 
 ### Expected behavior
