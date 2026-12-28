@@ -3,3 +3,7 @@ __pycache__/
 build/
 torchskradon.egg-info/
 data/
+.coverage
+.ruff_cache/
+.benchmarks/
+.pytest_cache/

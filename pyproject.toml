@@ -4,10 +4,10 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "torchskradon"
-version = "0.1.4"
+version = "0.2.0"
 description = "A differentiable implementation of scikit-image's Radon transform and filtered backprojection in PyTorch"
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.13"
 license = { text = "MIT" }
 authors = [{ name = "Tom Lütjen", email = "tom.luetjen@icloud.com" }]
 keywords = ["pytorch", "scikit-image", "radon", "tomography"]
@@ -16,9 +16,9 @@ classifiers = [
   "Intended Audience :: Developers",
   "License :: OSI Approved :: MIT License",
   "Programming Language :: Python :: 3 :: Only",
-  "Programming Language :: Python :: 3.12",
   "Programming Language :: Python :: 3.13",
   "Programming Language :: Python :: 3.14",
+  "Programming Language :: Python :: 3.15",
   "Topic :: Scientific/Engineering :: Artificial Intelligence",
 ]
 
@@ -55,7 +55,7 @@ exclude = ["tests*", "examples*", "benchmarks*"]
 
 [tool.ruff]
 line-length = 100
-target-version = "py312"
+target-version = "py313"
 exclude = ["*.ipynb"]
 
 [tool.ruff.lint]
